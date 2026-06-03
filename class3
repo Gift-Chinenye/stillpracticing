@@ -1,0 +1,47 @@
+"""""
+var1 = "obi"
+print(type(var1))
+var1 = 25.5
+x = str(var1)
+print(x); print(type(x))
+print(type(var1))
+var1 = "A"
+var2 = "a"
+print(ord(var1)); print(ord(var2))
+x = y = z = "orange"
+print(x); print(y); print(z)
+x, y, z, = "apple", "orange", "watermelon"
+print(x); print(y); print(z)
+
+
+for loop example 
+var1 = "Gift"
+for i in var1:
+    print(i)
+
+
+
+var1 = 'Gift'
+print(len(var1))
+
+
+var4 = "obi is a boy"
+print("gift" in var4)
+print("Gift" not in var4)
+
+var4 = "obi is a boy"
+print(var4[:3])
+print(var4[1:8:2])
+
+
+var5 = "informationtechnology"
+print(var5[1::3])
+
+"""""
+
+list = ["orange", "apple", "mango", "bannana", "grape", "cucumber" "papaya" "guava"] 
+#print(list[4][0])
+
+var6 = "obi is a boy"
+#print(var6.upper())
+#print(var6.strip()) 
